@@ -9,7 +9,7 @@ The fasta file is given as the argument.
 import csv
 import argparse
 import subprocess
-import multiprocessing as mp
+import multiprocessing as mp #For parallel processing
 from itertools import combinations
 from Bio import SeqIO, pairwise2
 from Bio.SeqRecord import SeqRecord
